@@ -24,8 +24,8 @@ Example Playbook
 
 ```
 - hosts: servers
-    roles:
-        - "ansible-victoriametrics-role"
+  roles:
+    - "ansible-victoriametrics-role"
 ```
 
 Tests
